@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For S, My Love 💗</title>
+
+  <style>
+    :root {
+      --rose: #c65f79;
+      --deep: #793d51;
+      --pink: #ffe5ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: #5e3542;
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(circle at top, #fffaf7, #ffe6ed 70%, #f8d5df);
+      overflow-x: hidden;
+    }
+
+    main {
+      width: min(900px, 92%);
+      margin: auto;
+      padding: 34px 0 70px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      font: 600 12px Arial, sans-serif;
+      color: var(--rose);
+    }
+
+    h1 {
+      font-size: clamp(2.3rem, 7vw, 4.8rem);
+      line-height: 1.05;
+      margin: 12px 0;
+      color: var(--deep);
+      font-weight: 500;
+    }
+
+    .intro {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      max-width: 620px;
+      margin: 0 auto 25px;
+    }
+
+    .photo-frame {
+      background: white;
+      padding: 10px;
+      border-radius: 20px;
+      box-shadow: 0 18px 45px #8b4b5c26;
+      max-width: 720px;
+      margin: 28px auto;
+    }
+
+    .photo-frame img {
+      display: block;
+      width: 100%;
+      max-height: 540px;
+      object-fit: cover;
+      border-radius: 13px;
+    }
+
+    .caption {
+      font-style: italic;
+      margin: 14px 0 0;
+      color: #8c5868;
+    }
+
+    .btn {
+      border: 0;
+      border-radius: 999px;
+      padding: 14px 25px;
+      cursor: pointer;
+      background: var(--rose);
+      color: white;
+      font: 600 15px Arial, sans-serif;
+      box-shadow: 0 8px 20px #c65f7938;
+      transition: transform .2s, background .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background: var(--deep);
+    }
+
+    .letter {
+      display: none;
+      max-width: 700px;
+      margin: 28px auto;
+      padding: clamp(22px, 5vw, 42px);
+      background: #fffdfb;
+      border: 1px solid #f2cbd5;
+      border-radius: 22px;
+      text-align: left;
+      box-shadow: 0 14px 40px #8b4b5c18;
+      line-height: 1.9;
+      font-size: 1.08rem;
+      animation: rise .6s ease;
+    }
+
+    .letter.show {
+      display: block;
+    }
+
+    .letter h2 {
+      text-align: center;
+      color: var(--deep);
+      font-weight: 500;
+      font-size: 2rem;
+      margin-top: 0;
+    }
+
+    .reasons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin: 38px 0;
+    }
+
+    .reason {
+      background: #fff9f7b8;
+      border: 1px solid #f5d4dd;
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .reason strong {
+      display: block;
+      color: var(--deep);
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      color: #9b6575;
+      font-size: .95rem;
+      margin-top: 35px;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -30px;
+      color: #d97791;
+      opacity: .6;
+      pointer-events: none;
+      animation: float 7s linear infinite;
+    }
+
+    @keyframes float {
+      to {
+        transform: translateY(-110vh) rotate(25deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="eyebrow">A little something, just for you</div>
+
+    <h1>For S, My Love <span aria-hidden="true">💗</span></h1>
+
+    <p class="intro">
+      Some moments are beautiful on their own.
+      They become even more special when I imagine sharing them with you.
+    </p>
+
+    <figure class="photo-frame">
+      <img src="s.jpg" alt="A collection of sweet memories and a sunset by the sea">
+      <figcaption class="caption">
+        Every little memory with you is a favorite.
+      </figcaption>
+    </figure>
+
+    <button class="btn" id="openLetter" aria-expanded="false" aria-controls="letter">
+      Open your letter 💌
+    </button>
+
+    <article class="letter" id="letter">
+      <h2>My dearest love,</h2>
+
+      <p>
+        I may not always find the perfect words, but I hope you know how much
+        you mean to me. You make ordinary days feel special, and even the
+        smallest moments become memories I want to keep.
+      </p>
+
+      <p>
+        Thank you for being you—for your kindness, your smile, and all the
+        little things that make you so wonderful. If I could choose one thing,
+        it would be to keep making more beautiful memories together.
+      </p>
+
+      <p>
+        Whenever life feels busy or far away, remember that you are loved,
+        appreciated, and thought of more than you know.
+      </p>
+
+      <p style="text-align: right;">
+        Always yours,<br>
+        <strong>Someone who loves you 💗</strong>
+      </p>
+    </article>
+
+    <h2 style="font-weight: 500; color: var(--deep); margin-top: 42px;">
+      A few reasons I love you
+    </h2>
+
+    <section class="reasons" aria-label="Reasons I love you">
+      <div class="reason">
+        <strong>Your smile</strong>
+        It can make even a difficult day feel lighter.
+      </div>
+
+      <div class="reason">
+        <strong>Your heart</strong>
+        The care and warmth you give to the people around you.
+      </div>
+
+      <div class="reason">
+        <strong>Our little moments</strong>
+        The simple memories that mean more than grand gestures.
+      </div>
+    </section>
+
+    <button class="btn" id="surprise">
+      One last little surprise ✨
+    </button>
+
+    <p id="surpriseText" hidden style="font-size: 1.2rem; color: var(--deep); margin-top: 20px;">
+      If I had to do it all over again, I’d still want to find my way to you. 💞
+    </p>
+
+    <footer>Made with love, just for you.</footer>
+  </main>
+
+  <script>
+    const letter = document.getElementById("letter");
+    const openButton = document.getElementById("openLetter");
+
+    openButton.addEventListener("click", () => {
+      const isOpen = letter.classList.toggle("show");
+
+      openButton.setAttribute("aria-expanded", String(isOpen));
+      openButton.textContent = isOpen
+        ? "Close your letter 💌"
+        : "Open your letter 💌";
+    });
+
+    document.getElementById("surprise").addEventListener("click", () => {
+      document.getElementById("surpriseText").hidden = false;
+    });
+
+    function addHeart() {
+      const heart = document.createElement("span");
+
+      heart.className = "heart";
+      heart.textContent = Math.random() > 0.5 ? "♡" : "♥";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (14 + Math.random() * 18) + "px";
+      heart.style.animationDuration = (5 + Math.random() * 4) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 9500);
+    }
+
+    setInterval(addHeart, 900);
+  </script>
+</body>
+</html>
