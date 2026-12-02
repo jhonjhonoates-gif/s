@@ -1,15 +1,18 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>For S, My Love 💗</title>
+  <title>Merry Christmas, My Love 🎄</title>
 
   <style>
     :root {
-      --rose: #c65f79;
-      --deep: #793d51;
-      --pink: #ffe5ec;
+      --red: #a83245;
+      --deep-red: #70202f;
+      --green: #1d5a40;
+      --gold: #c99b46;
+      --cream: #fffaf0;
     }
 
     * {
@@ -19,46 +22,54 @@
     body {
       margin: 0;
       min-height: 100vh;
-      color: #5e3542;
+      color: #563b35;
       font-family: Georgia, "Times New Roman", serif;
-      background: radial-gradient(circle at top, #fffaf7, #ffe6ed 70%, #f8d5df);
+      background: radial-gradient(
+        circle at top,
+        #fffdf6,
+        #f9e9d7 65%,
+        #f1d4c5
+      );
       overflow-x: hidden;
     }
 
     main {
       width: min(900px, 92%);
       margin: auto;
-      padding: 34px 0 70px;
+      padding: 40px 0 70px;
       text-align: center;
+      position: relative;
+      z-index: 1;
     }
 
     .eyebrow {
-      letter-spacing: .22em;
+      letter-spacing: .2em;
       text-transform: uppercase;
       font: 600 12px Arial, sans-serif;
-      color: var(--rose);
+      color: var(--red);
     }
 
     h1 {
-      font-size: clamp(2.3rem, 7vw, 4.8rem);
-      line-height: 1.05;
-      margin: 12px 0;
-      color: var(--deep);
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      line-height: 1.1;
+      margin: 16px 0;
+      color: var(--green);
       font-weight: 500;
     }
 
     .intro {
       font-size: 1.1rem;
-      line-height: 1.7;
+      line-height: 1.8;
       max-width: 620px;
-      margin: 0 auto 25px;
+      margin: 0 auto 28px;
     }
 
     .photo-frame {
       background: white;
       padding: 10px;
+      border: 2px solid #e9d4a2;
       border-radius: 20px;
-      box-shadow: 0 18px 45px #8b4b5c26;
+      box-shadow: 0 18px 45px #70202f20;
       max-width: 720px;
       margin: 28px auto;
     }
@@ -80,18 +91,18 @@
     .btn {
       border: 0;
       border-radius: 999px;
-      padding: 14px 25px;
+      padding: 15px 27px;
       cursor: pointer;
-      background: var(--rose);
+      background: var(--red);
       color: white;
       font: 600 15px Arial, sans-serif;
-      box-shadow: 0 8px 20px #c65f7938;
+      box-shadow: 0 8px 20px #a8324538;
       transition: transform .2s, background .2s;
     }
 
     .btn:hover {
       transform: translateY(-2px);
-      background: var(--deep);
+      background: var(--deep-red);
     }
 
     .letter {
@@ -99,23 +110,23 @@
       max-width: 700px;
       margin: 28px auto;
       padding: clamp(22px, 5vw, 42px);
-      background: #fffdfb;
-      border: 1px solid #f2cbd5;
+      background: #fffdf8;
+      border: 1px solid #e9d4a2;
       border-radius: 22px;
       text-align: left;
-      box-shadow: 0 14px 40px #8b4b5c18;
+      box-shadow: 0 14px 40px #70202f18;
       line-height: 1.9;
       font-size: 1.08rem;
-      animation: rise .6s ease;
     }
 
     .letter.show {
       display: block;
+      animation: rise .6s ease;
     }
 
     .letter h2 {
       text-align: center;
-      color: var(--deep);
+      color: var(--green);
       font-weight: 500;
       font-size: 2rem;
       margin-top: 0;
@@ -129,38 +140,44 @@
     }
 
     .reason {
-      background: #fff9f7b8;
-      border: 1px solid #f5d4dd;
+      background: #fffaf0;
+      border: 1px solid #e9d4a2;
       border-radius: 16px;
-      padding: 20px;
+      padding: 22px;
     }
 
     .reason strong {
       display: block;
-      color: var(--deep);
+      color: var(--green);
       margin-bottom: 8px;
       font-size: 1.1rem;
     }
 
     footer {
-      color: #9b6575;
+      color: #8c5868;
       font-size: .95rem;
       margin-top: 35px;
     }
 
-    .heart {
+    .snowflake {
       position: fixed;
-      bottom: -30px;
-      color: #d97791;
-      opacity: .6;
+      top: -30px;
+      color: white;
+      text-shadow: 0 0 5px #bca8a0;
       pointer-events: none;
-      animation: float 7s linear infinite;
+      z-index: 0;
+      animation: snowfall linear forwards;
     }
 
-    @keyframes float {
+    .decor {
+      font-size: 1.6rem;
+      margin: 20px 0;
+    }
+
+    @keyframes snowfall {
       to {
-        transform: translateY(-110vh) rotate(25deg);
-        opacity: 0;
+        transform: translateY(110vh) rotate(360deg);
+        opacity: .2;
       }
     }
 
@@ -186,82 +203,131 @@
 
 <body>
   <main>
-    <div class="eyebrow">A little something, just for you</div>
+    <div class="eyebrow">
+      A little Christmas surprise, just for you
+    </div>
 
-    <h1>For S, My Love <span aria-hidden="true">💗</span></h1>
+    <div class="decor" aria-hidden="true">
+      🎄 ✨ 🎁 ✨ 🎄
+    </div>
+
+    <h1>
+      Merry Christmas,<br>
+      My Love <span aria-hidden="true">❤️</span>
+    </h1>
 
     <p class="intro">
-      Some moments are beautiful on their own.
-      They become even more special when I imagine sharing them with you.
+      This Christmas, my greatest gift isn't something wrapped
+      under the tree. It's having you in my life.
+      Thank you for making my days brighter and my heart happier.
+      You make every season feel more beautiful.
     </p>
 
     <figure class="photo-frame">
-      <img src="s.jpg" alt="A collection of sweet memories and a sunset by the sea">
+      <img
+        src="s.jpg"
+        alt="A special Christmas memory with the person I love"
+      >
       <figcaption class="caption">
-        Every little memory with you is a favorite.
+        My favorite Christmas memories are the ones I share with you. ❤️
       </figcaption>
     </figure>
 
-    <button class="btn" id="openLetter" aria-expanded="false" aria-controls="letter">
-      Open your letter 💌
+    <button
+      class="btn"
+      id="openLetter"
+      aria-expanded="false"
+      aria-controls="letter"
+    >
+      Open your Christmas letter 💌
     </button>
 
     <article class="letter" id="letter">
-      <h2>My dearest love,</h2>
+      <h2>My Dearest Love,</h2>
 
       <p>
-        I may not always find the perfect words, but I hope you know how much
-        you mean to me. You make ordinary days feel special, and even the
-        smallest moments become memories I want to keep.
+        Merry Christmas, my love! 🎄
       </p>
 
       <p>
-        Thank you for being you—for your kindness, your smile, and all the
-        little things that make you so wonderful. If I could choose one thing,
-        it would be to keep making more beautiful memories together.
+        As the Christmas lights shine and the world fills with
+        happiness, I just want you to know how thankful I am
+        to have you in my life.
       </p>
 
       <p>
-        Whenever life feels busy or far away, remember that you are loved,
-        appreciated, and thought of more than you know.
+        You are one of the most beautiful gifts life has given me.
+        Your smile makes my days brighter, your kindness warms
+        my heart, and every moment with you becomes a memory
+        I want to keep forever.
+      </p>
+
+      <p>
+        This Christmas, I wish you endless happiness, good health,
+        peace of mind, and all the wonderful things your heart
+        deserves. I hope that whatever dreams you have, you
+        get closer to them every day.
+      </p>
+
+      <p>
+        More than anything, I hope we get to share more Christmas
+        seasons together, create more beautiful memories, and
+        continue choosing each other through every season of life.
+      </p>
+
+      <p>
+        Thank you for being my happiness, my comfort, and one
+        of my favorite reasons to smile.
       </p>
 
       <p style="text-align: right;">
-        Always yours,<br>
-        <strong>Someone who loves you 💗</strong>
+        With all my love,<br>
+        <strong>Your favorite person ❤️</strong>
       </p>
     </article>
 
-    <h2 style="font-weight: 500; color: var(--deep); margin-top: 42px;">
-      A few reasons I love you
+    <h2 style="font-weight: 500; color: var(--green); margin-top: 42px;">
+      My favorite Christmas gifts 🎁
     </h2>
 
-    <section class="reasons" aria-label="Reasons I love you">
+    <section class="reasons" aria-label="My favorite Christmas gifts">
       <div class="reason">
-        <strong>Your smile</strong>
-        It can make even a difficult day feel lighter.
+        <strong>Your Smile</strong>
+        The sweetest little light that makes my days brighter.
       </div>
 
       <div class="reason">
-        <strong>Your heart</strong>
-        The care and warmth you give to the people around you.
+        <strong>Your Love</strong>
+        A beautiful gift that makes even ordinary days special.
       </div>
 
       <div class="reason">
-        <strong>Our little moments</strong>
-        The simple memories that mean more than grand gestures.
+        <strong>Our Memories</strong>
+        The little moments together that I will always treasure.
       </div>
     </section>
 
     <button class="btn" id="surprise">
-      One last little surprise ✨
+      One last Christmas surprise ✨
     </button>
 
-    <p id="surpriseText" hidden style="font-size: 1.2rem; color: var(--deep); margin-top: 20px;">
-      If I had to do it all over again, I’d still want to find my way to you. 💞
+    <p
+      id="surpriseText"
+      hidden
+      style="font-size: 1.2rem; color: var(--green); margin-top: 25px; line-height: 1.8;"
+    >
+      If I could ask Santa for one thing this Christmas,
+      it would be more time, more memories, and more Christmases
+      with you. You will always be my favorite gift. ❤️🎄
     </p>
 
-    <footer>Made with love, just for you.</footer>
+    <div class="decor" aria-hidden="true">
+      ❄️ ✨ ❄️
+    </div>
+
+    <footer>
+      Made with love, just for you. Merry Christmas! ❤️
+    </footer>
   </main>
 
   <script>
@@ -272,30 +338,40 @@
       const isOpen = letter.classList.toggle("show");
 
       openButton.setAttribute("aria-expanded", String(isOpen));
+
       openButton.textContent = isOpen
-        ? "Close your letter 💌"
-        : "Open your letter 💌";
+        ? "Close your Christmas letter 💌"
+        : "Open your Christmas letter 💌";
     });
 
     document.getElementById("surprise").addEventListener("click", () => {
       document.getElementById("surpriseText").hidden = false;
     });
 
-    function addHeart() {
-      const heart = document.createElement("span");
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
 
-      heart.className = "heart";
-      heart.textContent = Math.random() > 0.5 ? "♡" : "♥";
-      heart.style.left = Math.random() * 100 + "vw";
-      heart.style.fontSize = (14 + Math.random() * 18) + "px";
-      heart.style.animationDuration = (5 + Math.random() * 4) + "s";
+    function addSnowflake() {
+      if (reducedMotion) return;
 
-      document.body.appendChild(heart);
+      const snowflake = document.createElement("span");
 
-      setTimeout(() => heart.remove(), 9500);
+      snowflake.className = "snowflake";
+      snowflake.textContent = Math.random() > 0.5 ? "❄" : "✦";
+      snowflake.style.left = Math.random() * 100 + "vw";
+      snowflake.style.fontSize = (12 + Math.random() * 16) + "px";
+      snowflake.style.opacity = 0.3 + Math.random() * 0.6;
+      snowflake.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+      document.body.appendChild(snowflake);
+
+      setTimeout(() => snowflake.remove(), 10000);
     }
 
-    setInterval(addHeart, 900);
+    if (!reducedMotion) {
+      setInterval(addSnowflake, 500);
+    }
   </script>
 </body>
 </html>
